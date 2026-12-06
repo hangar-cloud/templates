@@ -9,7 +9,7 @@ A small Rails 8 app with Active Record, on PostgreSQL when the service has `DATA
 - **Build:** The automatic builder detects Ruby from the `Gemfile` and `.ruby-version` and runs `bundle install`.
 - **Start:** The `Procfile`: `bin/rails server` on `PORT`, in `RAILS_ENV`, or `production` when it is not set.
 - **Health check:** `/health` answers 200.
-- **Port:** Hangar sets `PORT` (3000 by default) and the app listens on it, on `0.0.0.0`.
+- **Port:** Hangar sets `PORT` and the app listens on it, on `0.0.0.0`.
 
 ## Add a database
 

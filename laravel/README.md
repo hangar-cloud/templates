@@ -9,11 +9,11 @@ The Laravel 13 skeleton trimmed to one page, served by FrankenPHP. Sessions and 
 - **Build:** The automatic builder detects Laravel, installs the PHP extensions it needs and runs `composer install`.
 - **Start:** FrankenPHP serves `public/` on `PORT`.
 - **Health check:** `/up` answers 200.
-- **Port:** Hangar sets `PORT` (3000 by default) and the app listens on it, on `0.0.0.0`.
+- **Port:** Hangar sets `PORT` and the app listens on it, on `0.0.0.0`.
 
 ## Add a database
 
-Create a PostgreSQL or MySQL database in the same project and set the service's `DATABASE_URL` (or `DB_URL`) to its internal connection URL: it becomes the default connection. Set the pre-deploy command to `php artisan migrate --force` to migrate on every deploy. Set `APP_KEY` too (`php artisan key:generate --show`), so sessions survive a deploy.
+Create a PostgreSQL database in the same project and set the service's `DATABASE_URL` (or `DB_URL`) to its internal connection URL: it becomes the default connection. Set the pre-deploy command to `php artisan migrate --force` to migrate on every deploy. Set `APP_KEY` too (`php artisan key:generate --show`), so sessions survive a deploy.
 
 ## Run it locally
 

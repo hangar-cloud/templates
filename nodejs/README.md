@@ -9,7 +9,7 @@ A Node.js server on the built-in `http` module, with no dependencies.
 - **Build:** The automatic builder detects Node.js, uses the version in `engines` and runs `npm ci`.
 - **Start:** `npm run start`, which runs `node server.js` on `PORT`.
 - **Health check:** `/health` answers 200.
-- **Port:** Hangar sets `PORT` (3000 by default) and the app listens on it, on `0.0.0.0`.
+- **Port:** Hangar sets `PORT` and the app listens on it, on `0.0.0.0`.
 
 ## Run it locally
 

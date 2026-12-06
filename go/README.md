@@ -9,7 +9,7 @@ A Go server on the standard library's `net/http`, with graceful shutdown.
 - **Build:** The automatic builder detects `go.mod` and compiles a static binary with the Go version it names.
 - **Start:** The binary, which listens on `PORT`.
 - **Health check:** `/health` answers 200.
-- **Port:** Hangar sets `PORT` (3000 by default) and the app listens on it, on `0.0.0.0`.
+- **Port:** Hangar sets `PORT` and the app listens on it, on `0.0.0.0`.
 
 ## Run it locally
 

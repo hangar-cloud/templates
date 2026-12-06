@@ -9,7 +9,7 @@ A Next.js app with the App Router, rendered on the server on each request.
 - **Build:** The automatic builder detects Next.js, runs `npm ci` and `npm run build`.
 - **Start:** `npm run start` runs `next start`, which listens on `PORT`.
 - **Health check:** `/health` answers 200.
-- **Port:** Hangar sets `PORT` (3000 by default) and the app listens on it, on `0.0.0.0`.
+- **Port:** Hangar sets `PORT` and the app listens on it, on `0.0.0.0`.
 
 ## Run it locally
 
