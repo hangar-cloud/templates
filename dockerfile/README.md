@@ -7,7 +7,7 @@ A small Go server built by a multi-stage Dockerfile into a distroless image of a
 - **Build:** Set the service's build type to **Dockerfile**: Hangar runs `docker build` on this folder. The automatic builder would also build the Go code, and the page says which one ran.
 - **Start:** The image's `ENTRYPOINT`, which listens on `PORT`.
 - **Health check:** `/health` answers 200.
-- **Port:** Hangar sets `PORT` (3000 by default) and the app listens on it, on `0.0.0.0`.
+- **Port:** Hangar sets `PORT` and the app listens on it, on `0.0.0.0`.
 
 ## Deploy it
 

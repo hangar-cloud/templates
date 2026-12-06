@@ -9,7 +9,7 @@ A FastAPI app served by uvicorn, with its interactive API docs at `/docs`.
 - **Build:** The automatic builder detects FastAPI and installs `requirements.txt` with pip.
 - **Start:** `uvicorn main:app --host 0.0.0.0 --port $PORT`.
 - **Health check:** `/health` answers 200.
-- **Port:** Hangar sets `PORT` (3000 by default) and the app listens on it, on `0.0.0.0`.
+- **Port:** Hangar sets `PORT` and the app listens on it, on `0.0.0.0`.
 
 ## Run it locally
 

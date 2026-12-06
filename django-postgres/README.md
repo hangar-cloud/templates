@@ -9,7 +9,7 @@ A Django project served by gunicorn, on PostgreSQL when the service has `DATABAS
 - **Build:** The automatic builder detects Django and installs `requirements.txt` with pip.
 - **Start:** `python manage.py migrate && gunicorn mysite.wsgi:application`, on `PORT`. Migrations run on every deploy.
 - **Health check:** `/health` answers 200.
-- **Port:** Hangar sets `PORT` (3000 by default) and the app listens on it, on `0.0.0.0`.
+- **Port:** Hangar sets `PORT` and the app listens on it, on `0.0.0.0`.
 
 ## Add a database
 

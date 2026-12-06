@@ -9,7 +9,7 @@ A Flask app served by gunicorn.
 - **Build:** The automatic builder detects Flask and installs `requirements.txt` with pip.
 - **Start:** `gunicorn --bind 0.0.0.0:$PORT main:app`.
 - **Health check:** `/health` answers 200.
-- **Port:** Hangar sets `PORT` (3000 by default) and the app listens on it, on `0.0.0.0`.
+- **Port:** Hangar sets `PORT` and the app listens on it, on `0.0.0.0`.
 
 ## Run it locally
 

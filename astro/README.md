@@ -8,7 +8,7 @@ A static Astro site, served with compression and clean URLs.
 
 - **Build:** The automatic builder detects Astro, runs `npm ci` and `npm run build`.
 - **Start:** Caddy serves `dist/` on `PORT`.
-- **Port:** Hangar sets `PORT` (3000 by default) and the app listens on it, on `0.0.0.0`.
+- **Port:** Hangar sets `PORT` and the app listens on it, on `0.0.0.0`.
 
 ## Run it locally
 

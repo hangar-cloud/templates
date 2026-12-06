@@ -9,7 +9,7 @@ A Spring Boot 4 web app built with Maven, on Java 21.
 - **Build:** The automatic builder detects Maven and builds the jar with JDK 21.
 - **Start:** `java -jar` with `server.port` set to `PORT`.
 - **Health check:** `/health` answers 200.
-- **Port:** Hangar sets `PORT` (3000 by default) and the app listens on it, on `0.0.0.0`.
+- **Port:** Hangar sets `PORT` and the app listens on it, on `0.0.0.0`.
 
 ## Run it locally
 

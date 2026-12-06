@@ -22,7 +22,7 @@ The button opens `https://tryhangar.io/deploy` with this repository and the star
 
 Every starter follows the same rules, so the automatic builder runs it as it is:
 
-- it listens on `PORT`, which Hangar sets (3000 by default), on `0.0.0.0`;
+- it listens on `PORT`, which Hangar sets, on `0.0.0.0`;
 - it starts without a database, and the ones that use one read `DATABASE_URL` when it is set;
 - it pins its runtime version, so a build does not change under you.
 
